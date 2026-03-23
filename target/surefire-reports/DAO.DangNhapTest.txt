@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Test set: DAO.DangNhapTest
+-------------------------------------------------------------------------------
+Tests run: 10, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 1.165 s <<< FAILURE! -- in DAO.DangNhapTest
+DAO.DangNhapTest.TC001_DangNhapDungAdmin -- Time elapsed: 0.026 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: TC001: Đăng nhập admin phải thành công ==> expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:49)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:35)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:312)
+	at DAO.DangNhapTest.TC001_DangNhapDungAdmin(DangNhapTest.java:54)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+DAO.DangNhapTest.TC002_DangNhapDungNV -- Time elapsed: 0.022 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: TC002: Đăng nhập nv01 phải thành công ==> expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:49)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:35)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:312)
+	at DAO.DangNhapTest.TC002_DangNhapDungNV(DangNhapTest.java:62)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
